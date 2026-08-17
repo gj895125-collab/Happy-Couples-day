@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Kanmani ❤️</title>
+<meta name="theme-color" content="#12070d">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Parisienne&display=swap');
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:#090509;
+  color:#fff;
+  font-family:"DM Sans",sans-serif;
+  overflow-x:hidden;
+}
+.page{
+  min-height:100svh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px 20px;
+  overflow:hidden;
+}
+.glow{
+  position:absolute;
+  width:280px;height:280px;border-radius:50%;
+  filter:blur(80px);opacity:.28;pointer-events:none;
+}
+.g1{background:#ff477e;top:-90px;left:-100px}
+.g2{background:#a63dff;right:-120px;bottom:-100px}
+.content{position:relative;z-index:2;width:min(680px,100%);text-align:center}
+.script{font-family:Parisienne,cursive;font-size:clamp(2.8rem,12vw,5.5rem);font-weight:400}
+h1,h2{
+  font-family:"Cormorant Garamond",serif;
+  margin:8px 0 12px;
+  line-height:.95;
+}
+h1{font-size:clamp(3rem,13vw,6.5rem)}
+h2{font-size:clamp(2.5rem,10vw,4.5rem)}
+p{line-height:1.7;color:#eadfe5;font-size:1rem}
+.small{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#d9aaba}
+.btn{
+  border:0;border-radius:999px;padding:15px 25px;
+  font-size:1rem;font-weight:700;cursor:pointer;
+  color:#fff;background:linear-gradient(135deg,#ff477e,#c12b65);
+  box-shadow:0 10px 35px rgba(255,71,126,.28);
+  transition:.25s transform,.25s box-shadow;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 42px rgba(255,71,126,.4)}
+.ghost{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);box-shadow:none}
+.hidden{display:none!important}
+
+.heart{
+  position:fixed;z-index:5;pointer-events:none;
+  animation:floatUp 3.5s linear forwards;
+  font-size:18px;
+}
+@keyframes floatUp{
+  0%{transform:translateY(0) scale(.7) rotate(0);opacity:0}
+  15%{opacity:1}
+  100%{transform:translateY(-110vh) scale(1.35) rotate(25deg);opacity:0}
+}
+.pulse{
+  display:inline-block;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{50%{transform:scale(1.12)}}
+
+.card{
+  background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:28px;
+  padding:25px;
+  backdrop-filter:blur(14px);
+  box-shadow:0 20px 70px rgba(0,0,0,.35);
+}
+.timeline{display:grid;gap:14px;margin-top:24px;text-align:left}
+.event{
+  padding:19px 20px;border-left:2px solid #ff477e;
+  background:rgba(255,255,255,.045);border-radius:0 18px 18px 0;
+}
+.event b{font-family:"Cormorant Garamond",serif;font-size:1.45rem}
+.date{color:#ff8cac;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;margin-bottom:5px}
+
+.photos{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px;
+}
+.photo{
+  aspect-ratio:3/4;border-radius:20px;overflow:hidden;
+  background:linear-gradient(145deg,#28101b,#120a10);
+  border:1px solid rgba(255,255,255,.1);
+  position:relative;
+}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo span{
+  position:absolute;bottom:10px;left:10px;right:10px;
+  font-size:.75rem;text-shadow:0 2px 8px #000;
+}
+.note{
+  font-family:"Cormorant Garamond",serif;
+  font-size:1.45rem;line-height:1.55;
+}
+.choice{
+  display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px;
+}
+.final{
+  font-family:Parisienne,cursive;
+  font-size:clamp(2.5rem,10vw,4.8rem);
+  color:#ff9ab4;
+}
+.scrollHint{margin-top:28px;color:#aa8995;font-size:.78rem}
+footer{padding:25px;text-align:center;color:#765b66;font-size:.75rem}
+@media(max-width:520px){
+  .photos{grid-template-columns:1fr 1fr}
+  .photos .photo:last-child{display:none}
+  .card{padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<section class="page" id="home">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="small">A tiny corner of the internet</div>
+    <div class="script">For my</div>
+    <h1>Kanmani ❤️</h1>
+    <p>I made something small for the girl who somehow became such a big part of my world.</p>
+    <button class="btn" onclick="openLove()">Tap here, kutta 🥺</button>
+    <div class="scrollHint">there's a little surprise waiting ↓</div>
+  </div>
+</section>
+
+<section class="page hidden" id="love">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="script pulse">Happy Couples Day</div>
+    <h2>My Love ❤️</h2>
+    <div class="card">
+      <p class="note">
+        March 1, 2026 isn't just another date to me anymore.
+        It's the day our little “us” began.
+        And if I had to choose again, I'd still choose you.
+      </p>
+      <p>
+        You, my introvert girl, with your quiet little ways,
+        your smile, your presence, and all the tiny things that make
+        you <i>you</i>.
+      </p>
+    </div>
+    <button class="btn" onclick="showStory()" style="margin-top:20px">Our little story →</button>
+  </div>
+</section>
+
+<section class="page hidden" id="story">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="small">01 · 03 · 2026</div>
+    <h2>Our little story</h2>
+    <div class="timeline">
+      <div class="event">
+        <div class="date">The beginning</div>
+        <b>Somehow, it became us.</b>
+        <p>Two people met, talked, got closer… and somewhere along the way, something beautiful started.</p>
+      </div>
+      <div class="event">
+        <div class="date">The first date</div>
+        <b>You in your scrubs. Me trying to act normal. ❤️</b>
+        <p>One of those memories that quietly becomes one of your favourites.</p>
+      </div>
+      <div class="event">
+        <div class="date">March 1, 2026</div>
+        <b>Our day.</b>
+        <p>The day “I love you” became part of our story. And honestly, I wouldn't trade it for anything.</p>
+      </div>
+    </div>
+    <button class="btn" onclick="showPhotos()" style="margin-top:22px">A few memories →</button>
+  </div>
+</section>
+
+<section class="page hidden" id="photos">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="small">Us ♡</div>
+    <h2>Little memories</h2>
+    <p>Three little pieces of us. ❤️</p>
+
+    <div class="photos">
+      <div class="photo">
+        <img src="photo1.jpg" alt="Our memory 1">
+        <span>my favourite people ❤️</span>
+      </div>
+      <div class="photo">
+        <img src="photo2.jpg" alt="Our memory 2">
+        <span>one of my favourite days</span>
+      </div>
+      <div class="photo">
+        <img src="photo3.jpg" alt="Our memory 3">
+        <span>just us.</span>
+      </div>
+    </div>
+
+    <button class="btn" onclick="showQuestion()" style="margin-top:24px">One last thing…</button>
+  </div>
+</section>
+
+<section class="page hidden" id="question">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="script">One question…</div>
+    <h2>Will you keep choosing me? ❤️</h2>
+    <p>Even on the ordinary days. Especially on the ordinary days.</p>
+    <div class="choice">
+      <button class="btn" onclick="yes()">YES, ALWAYS 🥺❤️</button>
+      <button class="btn ghost" onclick="yes()">Of course, kutta ❤️</button>
+    </div>
+  </div>
+</section>
+
+<section class="page hidden" id="final">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="content">
+    <div class="small">March 1, 2026 → forever</div>
+    <div class="final">I choose you.</div>
+    <div class="card" style="margin-top:20px">
+      <p class="note">
+        No grand promises. No perfect story.<br>
+        Just me, wanting to keep making memories with you,
+        one day at a time.
+      </p>
+      <p><b>Happy Couples Day, my Kanmani. ❤️</b></p>
+      <p>Love, Sooraj</p>
+    </div>
+  </div>
+</section>
+
+<footer>made with way too much love ♡</footer>
+
+<script>
+function hearts(count=18){
+  const symbols=["❤️","💗","💕","💖","♡"];
+  for(let i=0;i<count;i++){
+    const h=document.createElement("div");
+    h.className="heart";
+    h.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    h.style.left=Math.random()*100+"vw";
+    h.style.bottom="-30px";
+    h.style.animationDelay=(Math.random()*1.5)+"s";
+    h.style.fontSize=(14+Math.random()*18)+"px";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+  }
+}
+function reveal(id){
+  document.querySelectorAll(".page").forEach(x=>x.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"smooth"});
+  hearts(16);
+}
+function openLove(){reveal("love")}
+function showStory(){reveal("story")}
+function showPhotos(){reveal("photos")}
+function showQuestion(){reveal("question")}
+function yes(){
+  reveal("final");
+  hearts(45);
+}
+setInterval(()=>hearts(1),2500);
+</script>
+
+</body>
+</html>
